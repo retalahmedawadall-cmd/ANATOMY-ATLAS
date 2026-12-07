@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anatomy Atlas – Explore the Human Body</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#/">Anatomy <b>Atlas</b></a>
+  <nav>
+    <a href="#/">Home</a><a href="#/systems">Explore the Body</a><a href="#/systems">Body Systems</a>
+    <a href="#/atlas">Atlas</a><a href="#/quiz">Quizzes</a><a href="#/about">About</a>
+  </nav>
+  <div class="search"><input id="q" placeholder="Search organs, systems…" autocomplete="off"><div id="res"></div></div>
+</header>
+<main id="app"></main>
+<footer>Anatomy Atlas · Educational science fair project · Not medical advice</footer>
+<button id="bot-btn">Ask BioBot</button>
+<div id="bot"><div id="bot-log"><p>Hi! Ask me about an organ or body system. I share educational information only, never diagnoses or treatment advice.</p></div>
+<form id="bot-form"><input id="bot-in" placeholder="e.g. What does the liver do?"><button>Send</button></form></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
