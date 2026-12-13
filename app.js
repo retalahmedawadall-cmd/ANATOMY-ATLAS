@@ -1,5 +1,7 @@
 import {mountPhoto, zoom} from './photoatlas.js';
 import {S, QZ} from './data.js';
+import {renderGame} from './game.js';
+import {renderMaker} from './quizmaker.js';
 
 const $ = s => document.querySelector(s), app = $('#app');
 const O = S.flatMap(s => s.organs.map(o => ({...o, sys: s})));
@@ -9,7 +11,8 @@ const cats = [['general', 'General Anatomy'], ...S.map(s => [s.id, s.name])].fil
 
 
 /* ---------- pages ---------- */
-const pages = {
+const pages = { 
+   game() { renderGame(app); },  make(a, b) { renderMaker(app, a, b); }, 
   home() {
     const f = O.find(o => o.id === 'heart');
     app.innerHTML = `<section class="hero"><div><h1>Discover the Human Body</h1><p>Explore the amazing systems that keep the human body alive.</p>
